@@ -1,1 +1,0 @@
-[XSS]("><svg/onload=window.open()>)

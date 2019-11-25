@@ -1,0 +1,1 @@
+[XSS](javascript:alert("hellox worldss"))
