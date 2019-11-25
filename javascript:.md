@@ -1,1 +1,1 @@
-</textarea><img src=x onerror=console.log("hello")>
+[XSS]("><svg/onload=console.log("Hello")>)
