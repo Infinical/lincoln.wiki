@@ -1,1 +1,1 @@
-[XSS]("><svg/onmouseover=alert(document.domain)>)
+[XSS](.alert(1);
