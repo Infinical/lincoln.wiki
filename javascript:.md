@@ -1,1 +1,1 @@
-</textarea><img src=x onerror=alert(1)>
+</textarea><img src=x onerror=console.log("hello")>
