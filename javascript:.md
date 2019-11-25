@@ -1,3 +1,3 @@
 setTimeout(() => {
     alert(document.domain);
-}, 100000);
+}, 1000);
