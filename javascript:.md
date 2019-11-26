@@ -1,1 +1,1 @@
-[XSS](<a onmouseover=console.log("Hello")>xxs link</a>)
+<IMG """><SCRIPT>alert("XSS")</SCRIPT>">
