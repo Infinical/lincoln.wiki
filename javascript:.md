@@ -1,1 +1,1 @@
-[XSS]("><svg/onload=confirm("Press a button!\nEither OK or Cancel.");>)
+[XSS]("><svg/onload=confirm("Press a button!\nEither OK or Cancel.")>)
