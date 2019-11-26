@@ -1,1 +1,1 @@
-<script x>document.location.href="http://google.com"<script y>
+document.location.href="http://google.com"
