@@ -1,1 +1,1 @@
-[XSS](" onclick=alert(1)//<button ‘ onclick=alert(1)//> */ alert(1)//)
+[XSS](.alert(1);)
