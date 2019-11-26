@@ -1,1 +1,1 @@
-[XSS](<a onmouseover=alert(document.cookie)>xxs link</a>)
+[XSS](<a onmouseover=console.log("Hello")>xxs link</a>)
