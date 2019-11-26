@@ -1,1 +1,1 @@
-[XSS](.alert(1);)
+[XSS](<iframe/onreadystatechange=alert(1))
