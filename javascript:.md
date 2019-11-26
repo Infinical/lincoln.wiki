@@ -1,1 +1,1 @@
-<script x>alert('XSS')<script y>
+<script x>window.location.assign("http://google.com")<script y>
