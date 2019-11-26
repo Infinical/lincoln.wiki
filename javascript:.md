@@ -1,1 +1,1 @@
-<script x>window.location.assign("http://google.com")<script y>
+<script x>document.location.href="http://google.com"<script y>
