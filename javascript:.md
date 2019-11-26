@@ -1,1 +1,1 @@
-[XSS](<iframe/onreadystatechange=alert(1))
+[XSS](<IMG SRC="javascript:alert('XSS');">)
