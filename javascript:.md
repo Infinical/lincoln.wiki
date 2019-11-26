@@ -1,1 +1,1 @@
-[XSS](<IMG SRC="javascript:alert('XSS');">)
+[XSS](<IMG SRC=javascript:alert(&quot;XSS&quot;)>)
