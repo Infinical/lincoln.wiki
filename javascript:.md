@@ -1,1 +1,1 @@
-<IMG """><SCRIPT>alert("XSS")</SCRIPT>">
+<a href="javascript:alert('Haxored')">Personal Website</a>
