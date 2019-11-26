@@ -1,1 +1,1 @@
-<IMG SRC="jav	ascript:alert('XSS');">
+<script x>alert('XSS')<script y>
